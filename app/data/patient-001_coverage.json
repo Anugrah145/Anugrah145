@@ -1,0 +1,100 @@
+{
+  "source": "synthetic",
+  "coverages": [
+    {
+      "policy_id": "cov-001",
+      "status": "active",
+      "patient_id": "patient-001",
+      "payer": {
+        "id": "payer-anthem",
+        "name": "Anthem Blue Cross",
+        "plan_id": "ANT-PPO-2025",
+        "phone": "+1-800-331-1476",
+        "website": "https://www.anthem.com"
+      },
+      "subscriber": {
+        "id": "sub-001",
+        "relationship": "self",
+        "first_name": "Avery",
+        "last_name": "Bennett",
+        "member_id": "XBC123456789",
+        "group_number": "GRP90210"
+      },
+      "coverage_period": {
+        "start": "2025-01-01",
+        "end": "2025-12-31"
+      },
+      "plan_name": "Preferred PPO 2000",
+      "network": "national",
+      "product_type": "PPO",
+      "class_of_coverage": "commercial",
+      "benefits": [
+        {
+          "category": "medical",
+          "cost_shares": [
+            { "type": "deductible", "network": "in-network", "amount": 2000, "currency": "USD" },
+            { "type": "out-of-pocket", "network": "in-network", "amount": 6000, "currency": "USD" },
+            { "type": "copay", "network": "in-network", "amount": 30, "currency": "USD", "notes": "primary care visit" },
+            { "type": "coinsurance", "network": "out-of-network", "amount": 0.4, "notes": "40% after deductible" }
+          ]
+        },
+        {
+          "category": "pharmacy",
+          "cost_shares": [
+            { "type": "copay", "network": "in-network", "amount": 10, "currency": "USD", "notes": "generic" },
+            { "type": "copay", "network": "in-network", "amount": 35, "currency": "USD", "notes": "preferred brand" },
+            { "type": "copay", "network": "in-network", "amount": 60, "currency": "USD", "notes": "non-preferred brand" }
+          ]
+        }
+      ],
+      "identifiers": ["memberId:XBC123456789", "group:GRP90210", "payerPlan:ANT-PPO-2025"],
+      "raw_source": {
+        "resourceType": "Coverage",
+        "status": "active",
+        "subscriberId": "XBC123456789",
+        "class": [
+          {"type": {"text": "group"}, "value": "GRP90210"},
+          {"type": {"text": "plan"}, "value": "Preferred PPO 2000"}
+        ]
+      }
+    },
+    {
+      "policy_id": "cov-000",
+      "status": "cancelled",
+      "patient_id": "patient-001",
+      "payer": {
+        "id": "payer-uhc",
+        "name": "UnitedHealthcare",
+        "plan_id": "UHC-HMO-2024",
+        "phone": "+1-877-842-3210",
+        "website": "https://www.uhc.com"
+      },
+      "subscriber": {
+        "id": "sub-001",
+        "relationship": "self",
+        "first_name": "Avery",
+        "last_name": "Bennett",
+        "member_id": "UHC987654321",
+        "group_number": "A12345"
+      },
+      "coverage_period": {
+        "start": "2024-01-01",
+        "end": "2024-12-31"
+      },
+      "plan_name": "HMO Basic 500",
+      "network": "regional",
+      "product_type": "HMO",
+      "class_of_coverage": "commercial",
+      "benefits": [
+        {
+          "category": "medical",
+          "cost_shares": [
+            { "type": "deductible", "network": "in-network", "amount": 500, "currency": "USD" },
+            { "type": "out-of-pocket", "network": "in-network", "amount": 3000, "currency": "USD" }
+          ]
+        }
+      ],
+      "identifiers": ["memberId:UHC987654321", "group:A12345"]
+    }
+  ]
+}

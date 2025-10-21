@@ -1,0 +1,81 @@
+{
+  "source": "synthetic",
+  "coverages": [
+    {
+      "policy_id": "cov-101",
+      "status": "active",
+      "patient_id": "patient-002",
+      "payer": {
+        "id": "payer-medicare",
+        "name": "Medicare",
+        "plan_id": "MED-A-2025",
+        "phone": "+1-800-633-4227",
+        "website": "https://www.medicare.gov"
+      },
+      "subscriber": {
+        "id": "sub-002",
+        "relationship": "self",
+        "first_name": "Jordan",
+        "last_name": "Chen",
+        "member_id": "A1B2C3D4E5",
+        "group_number": null
+      },
+      "coverage_period": {
+        "start": "2025-01-01",
+        "end": null
+      },
+      "plan_name": "Original Medicare Part A",
+      "network": "federal",
+      "product_type": "Medicare",
+      "class_of_coverage": "medicare",
+      "benefits": [
+        {
+          "category": "inpatient",
+          "cost_shares": [
+            { "type": "deductible", "amount": 1632, "currency": "USD", "notes": "per benefit period (2025 synthetic)" }
+          ]
+        }
+      ],
+      "identifiers": ["medicareId:A1B2C3D4E5"],
+      "raw_source": {"resourceType": "Coverage", "status": "active"}
+    },
+    {
+      "policy_id": "cov-102",
+      "status": "active",
+      "patient_id": "patient-002",
+      "payer": {
+        "id": "payer-wellrx",
+        "name": "Wellmark",
+        "plan_id": "WEL-POS-2025",
+        "phone": "+1-800-555-0100",
+        "website": "https://www.wellmark.com"
+      },
+      "subscriber": {
+        "id": "sub-003",
+        "relationship": "spouse",
+        "first_name": "Taylor",
+        "last_name": "Chen",
+        "member_id": "WM123789000",
+        "group_number": "WM-777"
+      },
+      "coverage_period": {
+        "start": "2025-03-15",
+        "end": "2026-03-14"
+      },
+      "plan_name": "POS Silver 2500",
+      "network": "regional",
+      "product_type": "POS",
+      "class_of_coverage": "commercial",
+      "benefits": [
+        {
+          "category": "medical",
+          "cost_shares": [
+            { "type": "deductible", "network": "in-network", "amount": 2500, "currency": "USD" },
+            { "type": "coinsurance", "network": "in-network", "amount": 0.2, "notes": "20% after deductible" }
+          ]
+        }
+      ],
+      "identifiers": ["memberId:WM123789000", "group:WM-777"]
+    }
+  ]
+}
